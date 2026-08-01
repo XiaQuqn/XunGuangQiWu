@@ -1,0 +1,2775 @@
+{
+ "slide_count": 26,
+ "slides": [
+  {
+   "slide": 1,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "策划人：山东农业大学 循光筑物团队"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "循光栖物"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "BUSINESS PLAN"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slide": 2,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0,
+     "text": "ORT"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "CONTENTS"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "团队"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "01"
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "PART 01"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "风险与前景"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "05"
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "PART 05"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "02"
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "PART 02"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "商业模式"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "04"
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "PART 04"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "市场分析"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "03"
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "PART 03"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "目录"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "项目介绍"
+    }
+   ]
+  },
+  {
+   "slide": 3,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "01"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "团队"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "THE COMPANY AND TEAM"
+    }
+   ]
+  },
+  {
+   "slide": 4,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "毕桓畅"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "山东农业大学 国际交流学院 会计学专业  大一\n负责品牌灵魂塑造、所有文案创作、内容运营及整体战略统筹。国奖级写手，网易签约音乐人"
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "东博华"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "山东农业大学 国际交流学院 会计学专业 大一\n负责商业计划书PPT设计、视觉物料制作、财务模型搭建。精通PPT/Excel"
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "张宸铭"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "山东科技大学 机械电子工程学院 大二\n负责所有产品3D建模、结构设计、渲染出图。熟练使用SolidWorks和中望CAD，有高教杯参赛经验"
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "沙耀宇"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "山东农业大学 国际交流学院 会计学专业 大一\n负责协助视觉设计、素材搜集、文件归档管理。与东博华组成视觉双人组"
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "团队成员"
+      },
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "GROUP (6)",
+         "depth": 2,
+         "kind": "group",
+         "children": [
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          },
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          }
+         ]
+        },
+        {
+         "type": "LINE (9)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "GROUP (6)",
+         "depth": 2,
+         "kind": "group",
+         "children": [
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          },
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          }
+         ]
+        },
+        {
+         "type": "LINE (9)",
+         "depth": 2
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slide": 5,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "02"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "项目介绍"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "PROJECT INTRODUCYION"
+    }
+   ]
+  },
+  {
+   "slide": 6,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "项目简述"
+      },
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "GROUP (6)",
+         "depth": 2,
+         "kind": "group",
+         "children": [
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          },
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          }
+         ]
+        },
+        {
+         "type": "LINE (9)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "GROUP (6)",
+         "depth": 2,
+         "kind": "group",
+         "children": [
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          },
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          }
+         ]
+        },
+        {
+         "type": "LINE (9)",
+         "depth": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "FREEFORM (5)",
+         "depth": 2
+        },
+        {
+         "type": "FREEFORM (5)",
+         "depth": 2
+        },
+        {
+         "type": "FREEFORM (5)",
+         "depth": 2
+        },
+        {
+         "type": "FREEFORM (5)",
+         "depth": 2
+        },
+        {
+         "type": "FREEFORM (5)",
+         "depth": 2
+        },
+        {
+         "type": "FREEFORM (5)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "品牌定位"
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "“循光栖物”是诞生于校园的创新型生物科普文创品牌，致力于将科学知识与艺术设计、情感价值相融合，为Z世代大学生提供独特的知识消费体验。"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "市场痛点"
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "准当代大学生对身边自然科学“熟悉又陌生”的认知断层，以及校园文创产品同质化、缺乏深度的市场痛点，满足学生对知识与情感的双重需求。"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "解决方案"
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0,
+     "text": "独创解决方案，用深度原创内容激发探索欲，以文创产品将生物学转化为日常体验，打造Z世代知识消费新范式。"
+    }
+   ]
+  },
+  {
+   "slide": 7,
+   "layout": "空白",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "我们是谁\n循光栖物\n一个诞生于校园的植物主题文创品牌\n“循光”：像植物追寻阳光一样，保持对世界的好奇\n“栖物”：与万物同栖，发现身边被忽略的生命奇迹\n核心理念：科学 × 艺术\n用严谨的科学视角观察，用温暖的艺术方式表达\n让每一次记录，都成为有故事的收藏"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    }
+   ]
+  },
+  {
+   "slide": 8,
+   "layout": "空白",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "我们做什么\n三大产品系列\n【循光·系列】帮你发现\n探索手账、便携显微镜、标本套装——让观察自然变得简单有趣\n【栖物·系列】帮你记住\n主题拍立得、叙事相纸、叶脉画框——把易逝的瞬间变成可触摸的回忆\n【实验室·系列】帮你表达\n细胞徽章、DNA拼图、故事八音盒——让知识成为你的品位标签\n不只是卖产品，更是提供一种生活方式"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    }
+   ]
+  },
+  {
+   "slide": 9,
+   "layout": "空白",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "为什么是我们\n三大核心优势\n科学深度\n每款产品都有生物专业背景支持，经得起推敲\n校园情感\n扎根校园场景，记录独属于你的青春记忆\n艺术表达\n所有产品都经过美学设计，照片本身就是艺术品\n团队跨学科组合\n会计写故事 + 生物做科普 + 机械搞建模 + 视觉做设计\n——别人很难复制"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    }
+   ]
+  },
+  {
+   "slide": 10,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "核心亮点"
+      },
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "GROUP (6)",
+         "depth": 2,
+         "kind": "group",
+         "children": [
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          },
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          }
+         ]
+        },
+        {
+         "type": "LINE (9)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "GROUP (6)",
+         "depth": 2,
+         "kind": "group",
+         "children": [
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          },
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          }
+         ]
+        },
+        {
+         "type": "LINE (9)",
+         "depth": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "FREEFORM (5)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "FREEFORM (5)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "FREEFORM (5)",
+       "depth": 1
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "商业模式"
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "采用“深度内容+情感品牌+知识文创”的闭环商业模式，构建“内容引流-情感沉淀-产品变现-社群反馈”的运营体系，摆脱传统电商的流量依赖。"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "产品创新"
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "推出以“手摇机械八音盒”“拍立得”为代表的叙事性产品矩阵，将校园生态故事、机械原理与美学设计深度融合，为用户带来兼具知识与情感价值的产品。"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "跨学科团队"
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "核心团队跨越会计学、生物科学、机械电子工程三大学科，实现从科学原理到商业策划的无缝衔接，队长拥有ACCA会员等多重身份及丰富经验，成员具备多元技能和创新能力，形成坚实的专业壁垒。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slide": 11,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "核心产品一：拍立得系统\n【显影的栖所】校园植物主题拍立得\n这不是一台普通的拍立得，而是一套“探索-记录-珍藏”的完整系统。\n三大模块：\n· 主机“栖光”：苔痕绿哑光机身，专为校园场景优化，静音模式适合图书馆使用\n· 灵魂“栖境”相纸：每张相纸都是一个自然主题——叶脉图谱、校园物候、细胞秘境，显影最后30秒会浮现半透明光影效果\n· 配件“共生”贴纸：可自由搭配的植物元素，让相机和你一起“生长”\n用户价值：\n拍下的不只是照片，更是可触摸的校园记忆"
+    }
+   ]
+  },
+  {
+   "slide": 12,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "核心产品二：叙事八音盒\n【远光的回响】可可西里主题八音盒\n一个关于守护与传承的故事，装进了这只小小的八音盒里。\n设计亮点：\n· 月白色实木机身，顶部镶嵌藏羚羊轮廓，羊眼嵌夜光石\n· 摇柄模拟藏羚羊弯角造型，每一次摇动都像在轻抚一只藏羚羊\n· 定制18音机芯，播放专属旋律《远光》——三段式情感叙事：远光·守望·回响\n隐藏互动：\n· 底部刻字：“猜猜我有多爱你——到月亮再绕回来”\n· 夜光羊眼只有在黑暗中才会发光，象征“眼角星星点点的光”\n用户价值：\n摇动的是旋律，唤醒的是心底的柔软"
+    }
+   ]
+  },
+  {
+   "slide": 13,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    }
+   ]
+  },
+  {
+   "slide": 14,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "03"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "市场分析"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "MARKET ANALYSIS"
+    }
+   ]
+  },
+  {
+   "slide": 15,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "宏观市场总览"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "2025年中国高校市场（含学生消费及其关联消费）总体规模预计突破1.3万亿元，2028年将增长至1.6万亿元，年均增长率稳定在5%左右。"
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "高校消费市场规模"
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "由近4000万高校学生构成，消费活力持续迸发，为面向校园的商业项目提供坚实底座。"
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "高校消费市场结构"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slide": 16,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "文创与科普细分赛道"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "PICTURE (13)",
+       "depth": 1,
+       "kind": "picture"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "作为高校市场的核心组成部分，高校文创产品因情感价值和纪念意义需求旺盛，但市场有痛点，产品同质化、定价高，为“循光栖物”这类创新文创留市场空间。"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "校园文创市场痛点"
+      },
+      {
+       "type": "PICTURE (13)",
+       "depth": 1,
+       "kind": "picture"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "2023年全国科普经费投入首破200亿元，公众参与科普活动超19亿人次，年轻一代消费向“精神感受”“情绪体验”跃迁，项目契合“体验式消费”和“知识消费”趋势。"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "科普消费市场趋势"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slide": 17,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "核心赛道洞察：拍立得市场复兴"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "情绪价值驱动：拍立得“即拍即得”的物理属性、不可复制的唯一性，提供对抗信息速朽的“情感原典”；“出片”社交刚需：满足年轻人朋友圈、小红书等社交平台“九宫格”追求；设备热潮印证：拍立得、Ccd相机等复古设备在学生群体中热度持续攀升。"
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "市场复兴驱动力"
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "拍立得相纸专利将于2024年底到期，供应链国产化将导致核心耗材成本大幅下降，项目可转向“美学+科普”的差异化情感与内容设计，抢占国产化浪潮中的品牌心智高地。"
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "市场窗口期与项目机遇"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slide": 18,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "核心赛道洞察：拍立得市场复兴"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "PICTURE (13)",
+       "depth": 1,
+       "kind": "picture"
+      },
+      {
+       "type": "PICTURE (13)",
+       "depth": 1,
+       "kind": "picture"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "主体为全国3167所高校约3891万在校大学生，年龄18-24岁，大一至大三学生为首要目标；延伸群体包括年轻校友及年轻教师/教职工群体。"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "基础画像"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "消费动机：为情绪价值、社交资本、个人兴趣付费，不仅为功能，更为氛围感、故事性和体验。价格与品质：追求性价比，“品质”与“设计感”是决策关键，愿为独特设计和情感共鸣付合理溢价。"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "心理与行为特征"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slide": 19,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "04"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "商业模式"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "FANANCING PLAN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slide": 20,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "核心逻辑"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "FREEFORM (5)",
+     "depth": 0
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "通过小红书《栖物鉴》《循光日志》持续输出高质量科普内容，吸引对自然和美学感兴趣的用户"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "用品牌故事和产品叙事建立情感连接，让用户从“喜欢看”变成“想要拥有”"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "三大产品系列承接用户需求——探索工具、记忆载体、美学符号，形成完整消费闭环"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "用户购买后进入“循光者”社群，分享作品、参与活动，成为新的内容来源"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "第二步：情感共鸣"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "第三步：成品变现"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "第四步：社群反哺"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "第一步：内容引流"
+    }
+   ]
+  },
+  {
+   "slide": 21,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0,
+     "text": "1. 差异化定位"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0,
+     "text": "不做富士的“平替”，做情感价值的“独一份”我们卖的不是相纸，是每一张照片背后的故事"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0,
+     "text": "2. 轻资产运营"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "3. 跨学科壁垒"
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1,
+       "text": "4. 专利窗口期"
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "核心优势"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "设计自研，生产外包预售模式，零库存压力内容自营，低成本获客"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "会计+生物+机械+视觉——别人学不会的组合 内容可以抄，但灵魂抄不走"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "富士相纸专利2024年底到期，国产供应链成熟，成本优势即将释放"
+    }
+   ]
+  },
+  {
+   "slide": 22,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "盈利来源"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0,
+     "text": "盈利来源：构建敏捷、抗风险的轻资产模型"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "GROUP (6)",
+         "depth": 2,
+         "kind": "group",
+         "children": [
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          },
+          {
+           "type": "FREEFORM (5)",
+           "depth": 3
+          },
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3,
+           "text": "01"
+          },
+          {
+           "type": "GROUP (6)",
+           "depth": 3,
+           "kind": "group",
+           "children": [
+            {
+             "type": "FREEFORM (5)",
+             "depth": 4
+            },
+            {
+             "type": "FREEFORM (5)",
+             "depth": 4
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "拍立得系统：主机+持续耗材（相纸复购）\n八音盒：单品销售，礼品属性强\n三大系列文创：手账、画框、徽章等"
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "核心收入：产品售卖"
+        }
+       ]
+      },
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "GROUP (6)",
+         "depth": 2,
+         "kind": "group",
+         "children": [
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          },
+          {
+           "type": "FREEFORM (5)",
+           "depth": 3
+          },
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3,
+           "text": "02"
+          },
+          {
+           "type": "GROUP (6)",
+           "depth": 3,
+           "kind": "group",
+           "children": [
+            {
+             "type": "FREEFORM (5)",
+             "depth": 4
+            },
+            {
+             "type": "FREEFORM (5)",
+             "depth": 4
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "社团/班级定制专属相纸边框\n毕业季主题产品联名\n校园活动伴手礼合作"
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "延伸收入：定制服务"
+        }
+       ]
+      },
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "GROUP (6)",
+         "depth": 2,
+         "kind": "group",
+         "children": [
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          },
+          {
+           "type": "FREEFORM (5)",
+           "depth": 3
+          },
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3,
+           "text": "03"
+          },
+          {
+           "type": "GROUP (6)",
+           "depth": 3,
+           "kind": "group",
+           "children": [
+            {
+             "type": "FREEFORM (5)",
+             "depth": 4
+            },
+            {
+             "type": "FREEFORM (5)",
+             "depth": 4
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "用户生成内容反哺品牌，降          低获客成本\n社群粘性带来持续复购"
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "长期价值：内容沉淀"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slide": 23,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      },
+      {
+       "type": "AUTO_SHAPE (1)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "05"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "风险与前景"
+      },
+      {
+       "type": "TEXT_BOX (17)",
+       "depth": 1,
+       "text": "STRATEGIC PLAN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slide": 24,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "风险"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2,
+         "text": "市场风险"
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "坚持差异化定位，不参与价格战；用内容建立品牌护城河，让用户为“故事”买单而非“耗材”"
+        }
+       ]
+      },
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2,
+         "text": "竞争风险"
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "富士相纸专利到期，国产供应链成本优势即将释放；我们提前布局，抢占用户心智"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2,
+         "text": "团队风险"
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "每周线上例会，云端协同办公；明确分工清单，你统一调度，确保主线不延误"
+        }
+       ]
+      },
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2,
+         "text": "产品风险"
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "小批量试产验证品质；与多家供应商合作，分散供应链风险；预留迭代空间快速优化"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "我们不怕风险，怕的是没有想好怎么应对。"
+    }
+   ]
+  },
+  {
+   "slide": 25,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "前景"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0,
+     "text": "我们的未来蓝图"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "GROUP (6)",
+         "depth": 2,
+         "kind": "group",
+         "children": [
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          },
+          {
+           "type": "FREEFORM (5)",
+           "depth": 3
+          },
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3,
+           "text": "01"
+          },
+          {
+           "type": "GROUP (6)",
+           "depth": 3,
+           "kind": "group",
+           "children": [
+            {
+             "type": "FREEFORM (5)",
+             "depth": 4
+            },
+            {
+             "type": "FREEFORM (5)",
+             "depth": 4
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "拍立得相纸专利2024年底到期，国产供应链即将释放成本优势\n我们站在“富士垄断打破”的历史节点上，提前布局新一代拍立得系统"
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "市场窗口"
+        }
+       ]
+      },
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "GROUP (6)",
+         "depth": 2,
+         "kind": "group",
+         "children": [
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          },
+          {
+           "type": "FREEFORM (5)",
+           "depth": 3
+          },
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3,
+           "text": "02"
+          },
+          {
+           "type": "GROUP (6)",
+           "depth": 3,
+           "kind": "group",
+           "children": [
+            {
+             "type": "FREEFORM (5)",
+             "depth": 4
+            },
+            {
+             "type": "FREEFORM (5)",
+             "depth": 4
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "短期（1年）：打磨核心产品，建立品牌认知，覆盖3-5所高校\n中期（2-3年）：拓展产品线，从拍立得延伸到更多“科学×艺术”文创\n长期（3-5年）：成为校园自然美学的代表品牌，让“循光栖物”成为一种生活态度"
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "产品路径"
+        }
+       ]
+      },
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "GROUP (6)",
+         "depth": 2,
+         "kind": "group",
+         "children": [
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3
+          },
+          {
+           "type": "FREEFORM (5)",
+           "depth": 3
+          },
+          {
+           "type": "AUTO_SHAPE (1)",
+           "depth": 3,
+           "text": "03"
+          },
+          {
+           "type": "GROUP (6)",
+           "depth": 3,
+           "kind": "group",
+           "children": [
+            {
+             "type": "FREEFORM (5)",
+             "depth": 4
+            },
+            {
+             "type": "FREEFORM (5)",
+             "depth": 4
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "让每一所大学的学生，\n都能用我们的产品，\n记录属于自己的、独一无二的青春记忆。"
+        },
+        {
+         "type": "TEXT_BOX (17)",
+         "depth": 2,
+         "text": "品牌愿景"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "我们相信\n真正的成功，不是打败了多少对手，\n而是让多少人，开始留意身边被忽略的美好。"
+    }
+   ]
+  },
+  {
+   "slide": 26,
+   "layout": "标题幻灯片",
+   "title_placeholder": null,
+   "shapes": [
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "AUTO_SHAPE (1)",
+     "depth": 0
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "携手共赢   共创未来"
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "LINE (9)",
+     "depth": 0
+    },
+    {
+     "type": "PICTURE (13)",
+     "depth": 0,
+     "kind": "picture"
+    },
+    {
+     "type": "TEXT_BOX (17)",
+     "depth": 0,
+     "text": "THANKS YOU"
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    },
+    {
+     "type": "GROUP (6)",
+     "depth": 0,
+     "kind": "group",
+     "children": [
+      {
+       "type": "GROUP (6)",
+       "depth": 1,
+       "kind": "group",
+       "children": [
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        },
+        {
+         "type": "AUTO_SHAPE (1)",
+         "depth": 2
+        }
+       ]
+      },
+      {
+       "type": "LINE (9)",
+       "depth": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
